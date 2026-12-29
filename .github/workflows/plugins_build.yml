@@ -54,6 +54,11 @@ jobs:
           echo "VARIANT_ROOT=$root" >> "$GITHUB_ENV"
           echo "APP_ID=termu$SUFFIX" >> "$GITHUB_ENV"
 
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 11
+
       - name: Build termux-shared libraries used by the plugins
         id: libraries
         shell: bash
@@ -123,6 +128,11 @@ jobs:
         with:
           name: termux-libraries
           path: libraries
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
 
       - name: Build termuj-${{ matrix.name }}-app
         shell: bash
