@@ -23,3 +23,4 @@ that skip variant.py. The outlines in launcher-letters.json are from
 [IBM Plex Mono Bold](https://github.com/google/fonts/tree/main/ofl/ibmplexmono)
 (SIL OFL 1.1), centered at (65, 54) and fitted to 15 × 16 viewport units.
 No font files or font tools are required to build the app.
+The Build plugins workflow applies that same letter to all eight plugin launchers via plugin-icons.py.
